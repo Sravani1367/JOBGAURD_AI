@@ -1,0 +1,89 @@
+[
+    {
+        "job_title":"Data Science Intern",
+        "department":null,
+        "similarity_score":20.5,
+        "skill_match_score":100.0,
+        "final_score":68.2,
+        "matched_skills":[
+            "c++",
+            "data science",
+            "java",
+            "machine learning",
+            "mysql",
+            "python"
+        ],
+        "missing_skills":[
+
+        ],
+        "fraudulent":0
+    },
+    {
+        "job_title":"Strong Infrastructure (web-service and API) Programmer",
+        "department":null,
+        "similarity_score":17.46,
+        "skill_match_score":100.0,
+        "final_score":66.98,
+        "matched_skills":[
+            "c++",
+            "javascript",
+            "machine learning",
+            "python"
+        ],
+        "missing_skills":[
+
+        ],
+        "fraudulent":0
+    },
+    {
+        "job_title":"Statistician",
+        "department":null,
+        "similarity_score":17.13,
+        "skill_match_score":100.0,
+        "final_score":66.85,
+        "matched_skills":[
+            "data science",
+            "java",
+            "machine learning",
+            "python"
+        ],
+        "missing_skills":[
+
+        ],
+        "fraudulent":0
+    },
+    {
+        "job_title":"Smartphone HTML5 Game Developer",
+        "department":null,
+        "similarity_score":15.72,
+        "skill_match_score":100.0,
+        "final_score":66.29,
+        "matched_skills":[
+            "c++",
+            "git",
+            "java",
+            "javascript",
+            "python",
+            "sql"
+        ],
+        "missing_skills":[
+
+        ],
+        "fraudulent":0
+    },
+    {
+        "job_title":"Senior Data Scientist",
+        "department":null,
+        "similarity_score":15.02,
+        "skill_match_score":100.0,
+        "final_score":66.01,
+        "matched_skills":[
+            "data science",
+            "machine learning"
+        ],
+        "missing_skills":[
+
+        ],
+        "fraudulent":0
+    }
+]
