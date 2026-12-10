@@ -1,12 +1,27 @@
-@"
-.venv/
-venv/
-__pycache__/
-*.py[cod]
+
+
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
-.streamlit/secrets.toml
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Private resume files
 data/resumes/
-*.log
-"@ | Set-Content .gitignore
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# IDE files
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
